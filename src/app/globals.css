@@ -10,7 +10,7 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 221.2 83.2% 53.3%;
+    --primary: 24.6 95% 53.1%;
     --primary-foreground: 210 40% 98%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
@@ -22,7 +22,7 @@
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 221.2 83.2% 53.3%;
+    --ring: 24.6 95% 53.1%;
     --radius: 0.5rem;
   }
 
@@ -39,7 +39,7 @@
 @layer utilities {
   .animated-underline {
     text-decoration: underline;
-    text-decoration-color: rgba(25, 114, 245, 0.3);
+    text-decoration-color: rgba(249, 115, 22, 0.3);
     text-underline-offset: 4px;
     text-decoration-thickness: 3px;
   }
@@ -47,11 +47,11 @@
   .artistic-bg {
     background: linear-gradient(
       135deg,
-      #f0f4ff 0%,
-      #e8f0fe 25%,
-      #f5f3ff 50%,
-      #ede9fe 75%,
-      #f0f4ff 100%
+      #fff7ed 0%,
+      #ffedd5 25%,
+      #fed7aa 50%,
+      #fdba74 75%,
+      #fff7ed 100%
     );
   }
 }

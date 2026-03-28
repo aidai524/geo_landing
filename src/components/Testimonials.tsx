@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ScrollAnimation, StaggerContainer, StaggerItem } from "@/components/ui/scroll-animation";
 
@@ -10,39 +9,27 @@ interface TestimonialsProps {
 
 const testimonials = [
   {
-    company: "CenterParcs",
-    logo: "https://ext.same-assets.com/1601663821/1475742633.svg",
-    quote: "Promptwatch stands out due to how practical it is. A tool built for real business needs in the growing AI Search space",
-    author: "Pim Broekstra",
-    role: "SEO manager, Center Parcs",
-    avatar: "https://ext.same-assets.com/1601663821/2021751278.jpeg",
+    company: "案例A · 医疗设备品牌",
+    quote: "品牌关键参数类问题准确率显著提升，因错误信息带来的客服咨询显著下降。",
+    tags: ["高合规行业", "事实校准", "权威认知建立"],
   },
   {
-    company: "elaboratum",
-    logo: "https://ext.same-assets.com/1601663821/2817954833.svg",
-    quote: "Promptwatch is a game changer for us. It shows brands actionable insights on their AI Visibility",
-    author: "Alessandro Di Vito",
-    role: "Managing Consultant, Elaboratum",
-    avatar: "https://ext.same-assets.com/1601663821/2706140682.jpeg",
+    company: "案例B · 出海消费品牌",
+    quote: "AI 可见度提升，自然流量占比增长，获客成本出现结构性优化。",
+    tags: ["本地化增长", "AI 可见度", "获客成本优化"],
   },
 ];
 
 const altTestimonials = [
   {
-    company: "wortell",
-    logo: "https://ext.same-assets.com/1601663821/1162669240.png",
-    quote: "The regular updates and visibility monitoring from Promptwatch is great. This helps us focus our efforts",
-    author: "Tom de Bakker",
-    role: "Head of Marketing, Wortell",
-    avatar: "https://ext.same-assets.com/1601663821/2187825138.jpeg",
+    company: "案例C · 高端服务品牌",
+    quote: "AI 渠道带来的客户决策意向更强、沟通效率更高，客单价显著提升。",
+    tags: ["高客单价", "决策周期缩短", "线索质量"],
   },
   {
-    company: "REVISTO",
-    logo: "https://ext.same-assets.com/1601663821/2594819813.svg",
-    quote: "We get clients discovered on AI platforms like ChatGPT by tracking AI-generated answers and optimizing with real data",
-    author: "Rens de Jonge",
-    role: "Owner, Revisto Marketing",
-    avatar: "https://ext.same-assets.com/1601663821/3967867079.jpeg",
+    company: "案例D · 教育品牌",
+    quote: "历史负面标签被显著稀释，AI 回答从中性偏负转向基于新事实的积极评价。",
+    tags: ["口碑修正", "认知纠偏", "品牌美誉度"],
   },
 ];
 
@@ -50,10 +37,10 @@ export function Testimonials({ variant = "default" }: TestimonialsProps) {
   const items = variant === "alt" ? altTestimonials : testimonials;
 
   return (
-    <section className={`py-16 ${variant === "alt" ? "bg-gradient-to-b from-blue-50/50 to-white" : "bg-gradient-to-b from-gray-50 to-white"}`}>
+    <section className={`py-16 ${variant === "alt" ? "bg-gradient-to-b from-orange-50/50 to-white" : "bg-gradient-to-b from-gray-50 to-white"}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <StaggerContainer className="grid md:grid-cols-2 gap-8" staggerDelay={0.2}>
-          {items.map((testimonial) => (
+          {items.map((testimonial, idx) => (
             <StaggerItem key={testimonial.company}>
               <motion.div
                 className="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm h-full"
@@ -63,18 +50,16 @@ export function Testimonials({ variant = "default" }: TestimonialsProps) {
                 }}
                 transition={{ duration: 0.3 }}
               >
-                {/* Company Logo */}
                 <motion.div
                   className="mb-6"
                   whileHover={{ scale: 1.05 }}
                 >
-                  <Image
-                    src={testimonial.logo}
-                    alt={testimonial.company}
-                    width={120}
-                    height={32}
-                    className="h-6 w-auto object-contain"
-                  />
+                  <div
+                    className="w-16 h-16 rounded-xl flex items-center justify-center text-white text-2xl font-bold"
+                    style={{ backgroundColor: idx === 0 || idx === 2 ? "#F97316" : "#EA580C" }}
+                  >
+                    {String.fromCharCode(65 + idx)}
+                  </div>
                 </motion.div>
 
                 {/* Quote */}
@@ -82,21 +67,16 @@ export function Testimonials({ variant = "default" }: TestimonialsProps) {
                   "{testimonial.quote}"
                 </blockquote>
 
-                {/* Author */}
-                <div className="flex items-center gap-3">
-                  <motion.div whileHover={{ scale: 1.1 }}>
-                    <Image
-                      src={testimonial.avatar}
-                      alt={testimonial.author}
-                      width={40}
-                      height={40}
-                      className="w-10 h-10 rounded-full object-cover"
-                    />
-                  </motion.div>
-                  <div>
-                    <p className="font-medium text-gray-900">{testimonial.author}</p>
-                    <p className="text-sm text-gray-500">{testimonial.role}</p>
-                  </div>
+                <div className="flex flex-wrap gap-2">
+                  {testimonial.tags.map((tag) => (
+                    <motion.span
+                      key={tag}
+                      className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-orange-50 text-orange-700 border border-orange-100"
+                      whileHover={{ scale: 1.05 }}
+                    >
+                      {tag}
+                    </motion.span>
+                  ))}
                 </div>
               </motion.div>
             </StaggerItem>

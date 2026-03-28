@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Promptwatch - AI Search Visibility Platform",
-  description: "Track and optimize visibility in ChatGPT, Gemini and other AI Search engines",
+  title: "十橙智能 - AI 全域增长科技公司",
+  description: "通过自研 10X AI 增长引擎与 GEO 方法论，帮助企业在 AI 搜索、智能问答与推荐场景中建立权威信源，提升 AI 可见度、推荐占位与高质量转化。",
 };
 
 export default function RootLayout({
@@ -12,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="zh-CN">
       <body>{children}</body>
     </html>
   );

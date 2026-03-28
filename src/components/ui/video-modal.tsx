@@ -61,7 +61,7 @@ export function VideoModal({ isOpen, onClose, videoUrl = "https://www.youtube.co
               <div className="aspect-video">
                 <iframe
                   src={videoUrl}
-                  title="Promptwatch Demo"
+                  title="十橙智能 GEO 演示"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                   className="w-full h-full"

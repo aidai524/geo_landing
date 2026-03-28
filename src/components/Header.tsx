@@ -8,31 +8,31 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navItems = {
   solutions: {
-    label: "Solutions",
+    label: "解决方案",
     items: [
-      { title: "For Agencies", desc: "Scale your AI SEO services", href: "#" },
-      { title: "For Marketing Teams", desc: "Drive brand visibility in AI", href: "#" },
-      { title: "For SEO Teams", desc: "Optimize for AI search engines", href: "#" },
-      { title: "For Enterprise", desc: "Enterprise-grade AI visibility", href: "#" },
+      { title: "高客单价品牌", desc: "提升 AI 可见度与推荐占位", href: "#" },
+      { title: "企业服务/SaaS", desc: "AI 认知优化与线索增长", href: "#" },
+      { title: "医疗/高合规行业", desc: "权威信源建设与事实校准", href: "#" },
+      { title: "出海品牌", desc: "本地化 AI 增长方案", href: "#" },
     ],
   },
   features: {
-    label: "Features",
+    label: "核心能力",
     items: [
-      { title: "AI Visibility Tracking", desc: "Monitor your brand across LLMs", href: "#" },
-      { title: "Prompt Analytics", desc: "See what prompts mention you", href: "#" },
-      { title: "Crawler Logs", desc: "Real-time AI crawler monitoring", href: "#" },
-      { title: "Citation Analysis", desc: "Track your content citations", href: "#" },
-      { title: "Competitor Tracking", desc: "Compare with competitors", href: "#" },
+      { title: "GEO 全链路优化", desc: "从洞察到转化的闭环", href: "#" },
+      { title: "10X AI 增长引擎", desc: "四大智能体协同驱动", href: "#" },
+      { title: "AI 可见度监控", desc: "六大平台实时监测", href: "#" },
+      { title: "品牌认知优化", desc: "管理 AI 对品牌的理解", href: "#" },
+      { title: "白帽信源建设", desc: "可持续的数字资产", href: "#" },
     ],
   },
   resources: {
-    label: "Resources",
+    label: "资源",
     items: [
-      { title: "Blog", desc: "Latest AI search insights", href: "#" },
-      { title: "Documentation", desc: "Get started guides", href: "#" },
-      { title: "Case Studies", desc: "Customer success stories", href: "#" },
-      { title: "API Reference", desc: "Developer documentation", href: "#" },
+      { title: "GEO 方法论", desc: "系统化增长策略", href: "#" },
+      { title: "行业报告", desc: "AI 搜索趋势洞察", href: "#" },
+      { title: "案例研究", desc: "真实增长结果验证", href: "#" },
+      { title: "常见问题", desc: "快速了解 GEO", href: "#" },
     ],
   },
 };
@@ -69,9 +69,9 @@ export function Header() {
     <>
       {/* Announcement Banner */}
       <div className="bg-[#1a2744] text-white py-2 px-4 text-center text-sm">
-        <span className="font-medium">The State of AI Search — March 2026</span>{" "}
+        <span className="font-medium">GEO 行业洞察 — 2026</span>{" "}
         <Link href="#" className="underline hover:no-underline">
-          Read the latest data reports →
+          阅读最新行业报告 →
         </Link>
       </div>
 
@@ -82,10 +82,10 @@ export function Header() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2">
               <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="28" height="28" rx="6" fill="#1972F5"/>
+                <rect width="28" height="28" rx="6" fill="#F97316"/>
                 <path d="M8 10h4v8H8v-8zm8 0h4v8h-4v-8z" fill="white"/>
               </svg>
-              <span className="font-semibold text-xl text-gray-900">promptwatch</span>
+              <span className="font-semibold text-xl text-gray-900">十橙智能</span>
             </Link>
 
             {/* Desktop Navigation */}
@@ -94,7 +94,7 @@ export function Header() {
                 <div key={key} className="relative">
                   <button
                     className={`flex items-center gap-1 px-4 py-2 text-sm transition-colors ${
-                      activeDropdown === key ? "text-[#1972F5]" : "text-gray-600 hover:text-gray-900"
+                      activeDropdown === key ? "text-[#F97316]" : "text-gray-600 hover:text-gray-900"
                     }`}
                     onClick={() => setActiveDropdown(activeDropdown === key ? null : key)}
                   >
@@ -125,7 +125,7 @@ export function Header() {
                               onClick={() => setActiveDropdown(null)}
                             >
                               <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-100 transition-colors">
-                                <div className="w-2 h-2 rounded-full bg-[#1972F5]" />
+                                <div className="w-2 h-2 rounded-full bg-[#F97316]" />
                               </div>
                               <div>
                                 <p className="font-medium text-gray-900 text-sm">{item.title}</p>
@@ -140,17 +140,17 @@ export function Header() {
                 </div>
               ))}
               <Link href="#" className="px-4 py-2 text-sm text-gray-600 hover:text-gray-900">
-                Pricing
+                关于我们
               </Link>
             </nav>
 
             {/* Desktop CTAs */}
             <div className="hidden md:flex items-center gap-3">
               <Link href="#" className="text-sm text-gray-600 hover:text-gray-900">
-                Book a Demo
+                预约咨询
               </Link>
-              <Button className="bg-[#1972F5] hover:bg-[#1565D8] text-white rounded-full px-5 group">
-                Start 7-day free trial
+              <Button className="bg-[#F97316] hover:bg-orange-600 text-white rounded-full px-5 group">
+                获取 AI 可见度快检
                 <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
               </Button>
             </div>
@@ -193,10 +193,10 @@ export function Header() {
                 <div className="flex items-center justify-between p-4 border-b border-gray-100">
                   <Link href="/" className="flex items-center gap-2" onClick={() => setMobileMenuOpen(false)}>
                     <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <rect width="28" height="28" rx="6" fill="#1972F5"/>
+                      <rect width="28" height="28" rx="6" fill="#F97316"/>
                       <path d="M8 10h4v8H8v-8zm8 0h4v8h-4v-8z" fill="white"/>
                     </svg>
-                    <span className="font-semibold text-xl text-gray-900">promptwatch</span>
+                    <span className="font-semibold text-xl text-gray-900">十橙智能</span>
                   </Link>
                   <button
                     className="p-2 rounded-lg hover:bg-gray-100 transition-colors"
@@ -216,17 +216,17 @@ export function Header() {
                     className="block py-3 text-gray-900 font-medium border-b border-gray-100"
                     onClick={() => setMobileMenuOpen(false)}
                   >
-                    Pricing
+                    关于我们
                   </Link>
                 </nav>
 
                 {/* CTAs */}
                 <div className="p-4 border-t border-gray-100 space-y-3">
                   <Button variant="outline" className="w-full rounded-full" onClick={() => setMobileMenuOpen(false)}>
-                    Book a Demo
+                    预约咨询
                   </Button>
-                  <Button className="w-full bg-[#1972F5] hover:bg-[#1565D8] text-white rounded-full" onClick={() => setMobileMenuOpen(false)}>
-                    Start 7-day free trial
+                  <Button className="w-full bg-[#F97316] hover:bg-orange-600 text-white rounded-full" onClick={() => setMobileMenuOpen(false)}>
+                    获取 AI 可见度快检
                     <ArrowRight size={16} className="ml-1" />
                   </Button>
                 </div>
@@ -267,7 +267,7 @@ function MobileNavSection({ nav, onClose }: { nav: typeof navItems.solutions; on
                 <Link
                   key={i}
                   href={item.href}
-                  className="block py-2 text-gray-600 hover:text-[#1972F5] transition-colors"
+                  className="block py-2 text-gray-600 hover:text-[#F97316] transition-colors"
                   onClick={onClose}
                 >
                   {item.title}

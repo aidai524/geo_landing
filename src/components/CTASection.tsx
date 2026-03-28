@@ -5,12 +5,12 @@ import { motion } from "framer-motion";
 import { ScrollAnimation } from "@/components/ui/scroll-animation";
 
 const floatingIcons = [
-  { icon: "✦", color: "blue", position: "top-16 left-[15%]", delay: 0 },
-  { icon: "🌐", color: "gray", position: "top-20 right-[20%]", delay: 0.5 },
-  { icon: "⚡", color: "green", position: "top-1/2 left-[10%]", delay: 1 },
-  { icon: "✓", color: "purple", position: "top-1/3 right-[10%]", delay: 1.5 },
-  { icon: "☀️", color: "yellow", position: "bottom-24 left-[20%]", delay: 2 },
-  { icon: "🎯", color: "orange", position: "bottom-16 right-[15%]", delay: 0.7 },
+  { icon: "🎯", color: "orange", position: "top-16 left-[15%]", delay: 0 },
+  { icon: "📈", color: "green", position: "top-20 right-[20%]", delay: 0.5 },
+  { icon: "🔗", color: "blue", position: "top-1/2 left-[10%]", delay: 1 },
+  { icon: "✅", color: "purple", position: "top-1/3 right-[10%]", delay: 1.5 },
+  { icon: "🧠", color: "gray", position: "bottom-24 left-[20%]", delay: 2 },
+  { icon: "⚡", color: "yellow", position: "bottom-16 right-[15%]", delay: 0.7 },
 ];
 
 export function CTASection() {
@@ -62,8 +62,8 @@ export function CTASection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          Get traffic that converts from{" "}
-          <span className="animated-underline text-[#1972F5]">AI search</span>
+          看看你的品牌{" "}
+          <span className="animated-underline text-[#F97316]">是否已经进入 AI 的推荐名单</span>
         </motion.h2>
         <motion.p
           className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto"
@@ -71,8 +71,7 @@ export function CTASection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          Track and optimize visibility in ChatGPT, Gemini and other AI
-          Search engines to drive traffic to your website that converts.
+          获取品牌 AI 可见度快检，了解你的品牌在主流大模型中的可见率、推荐占位与认知健康度。
         </motion.p>
 
         <motion.div
@@ -83,12 +82,12 @@ export function CTASection() {
         >
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <Button variant="outline" className="rounded-full px-6 py-5 text-base">
-              Book a demo
+              预约顾问咨询
             </Button>
           </motion.div>
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-            <Button className="bg-[#1972F5] hover:bg-[#1565D8] text-white rounded-full px-6 py-5 text-base group">
-              Get Started
+            <Button className="bg-[#F97316] hover:bg-[#EA580C] text-white rounded-full px-6 py-5 text-base group">
+              获取品牌 AI 可见度快检
               <motion.svg
                 className="ml-2 w-4 h-4"
                 fill="none"
