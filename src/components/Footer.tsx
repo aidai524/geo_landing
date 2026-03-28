@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ScrollAnimation } from "@/components/ui/scroll-animation";
 
@@ -92,10 +93,7 @@ export function Footer() {
             {/* Brand Column */}
             <div className="lg:col-span-1">
               <Link href="/" className="flex items-center gap-2 mb-4">
-                <svg width="32" height="32" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="28" height="28" rx="6" fill="#F97316"/>
-                  <path d="M8 10h4v8H8v-8zm8 0h4v8h-4v-8z" fill="white"/>
-                </svg>
+                <Image src="/logo.png" alt="十橙智能" width={32} height={32} />
                 <span className="font-semibold text-xl text-white">十橙智能</span>
               </Link>
               <p className="text-sm text-gray-400 mb-6 leading-relaxed">
@@ -208,8 +206,8 @@ export function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-sm">
               <span className="text-gray-400">联系我们：</span>
-              <a href="mailto:contact@shicheng.ai" className="text-[#F97316] hover:underline">
-                contact@shicheng.ai
+              <a href="mailto:contact@10geo.com" className="text-[#F97316] hover:underline">
+                contact@10geo.com
               </a>
               <span className="text-gray-600 mx-2">|</span>
               <span className="text-gray-400">加入我们</span>

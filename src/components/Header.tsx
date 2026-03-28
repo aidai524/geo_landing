@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -80,11 +81,8 @@ export function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2">
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="28" height="28" rx="6" fill="#F97316"/>
-                <path d="M8 10h4v8H8v-8zm8 0h4v8h-4v-8z" fill="white"/>
-              </svg>
+              <Link href="/" className="flex items-center gap-2">
+              <Image src="/logo.png" alt="十橙智能" width={28} height={28} />
               <span className="font-semibold text-xl text-gray-900">十橙智能</span>
             </Link>
 
@@ -192,10 +190,7 @@ export function Header() {
                 {/* Header */}
                 <div className="flex items-center justify-between p-4 border-b border-gray-100">
                   <Link href="/" className="flex items-center gap-2" onClick={() => setMobileMenuOpen(false)}>
-                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <rect width="28" height="28" rx="6" fill="#F97316"/>
-                      <path d="M8 10h4v8H8v-8zm8 0h4v8h-4v-8z" fill="white"/>
-                    </svg>
+                    <Image src="/logo.png" alt="十橙智能" width={28} height={28} />
                     <span className="font-semibold text-xl text-gray-900">十橙智能</span>
                   </Link>
                   <button
